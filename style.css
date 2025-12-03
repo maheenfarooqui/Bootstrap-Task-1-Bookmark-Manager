@@ -1,0 +1,143 @@
+.logIn{
+    background-color: #FA5959;
+    color: white;
+    padding: 8px 20px;
+}
+.formbtn{
+    width: 150px;
+}
+.button{
+    background-color: #5267DF;
+    color: white;
+    padding: 8px 20px;
+}
+.light{
+    background-color:  rgb(247 247 247);
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 8px 20px;
+}
+.light:hover{
+    background-color: #5267DF;
+    transition: 0.3s;
+    color: white;
+}
+h1{
+    font-family: poppins, sans-serif;
+    font-size: 60px;
+}
+p{
+    font-family: poppins, sans-serif;
+    color: grey;
+}
+.imgBg{
+    position: relative;
+    z-index: 1;
+}
+.imgBg::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 80%;
+  background: #5267DF; 
+  bottom: -90px; 
+  right: -60px;
+  z-index: -1;
+  border-top-left-radius: 9999px;
+  border-bottom-left-radius: 9999px;
+}
+.imgBg2{
+    position: relative;
+    z-index: 1;
+}
+.imgBg2::before {
+  content: "";
+  position: absolute;
+  width: 520px;
+  height: 78%;
+  background: #5267DF; 
+  bottom: -50px; 
+  left: -60px;
+z-index: -1;
+  border-top-right-radius: 9999px;
+  border-bottom-right-radius: 9999px;
+}
+.imgBg3{
+    position: relative;
+    z-index: 1;
+}
+.imgBg3::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 70%;
+  background: #5267DF; 
+  bottom: -90px; 
+  right: -60px;
+  z-index: -1;
+  border-top-left-radius: 9999px;
+  border-bottom-left-radius: 9999px;
+}
+.bgColor{
+    background-color: #F7F7F7;
+    margin-top: 200px;
+}
+.border-b {
+    border-bottom-width: 1px;
+}
+.bgColor2{
+     background-color: #5267DF;
+     padding: 50px;
+}
+.bgF{
+    background-color: #242A45;
+    margin-top: -30px;
+    color: white;
+}
+.socialIcons .fa-brands{
+    font-size: 30px;
+    color: white;
+    margin-right: 15px;
+    cursor: pointer;
+}
+.textC{
+    color: white;
+    
+}
+@media only screen and (max-width: 592px){
+     .formR{
+        flex-direction: column;
+     }
+    
+}
+@media only screen and (max-width: 768px){
+    .ref{
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center     !important;
+        justify-self:center     !important;
+        margin: 0 auto !important;
+        padding: 0  !important;
+        text-align: center !important;
+    }
+}
+
+@media only screen and (max-width: 992px){
+    h1{
+        font-size: 30px;
+    }
+    .imgBg::before{
+        display: none;
+    }
+    .imgBg2::before{
+        display: none;
+    }
+    .imgBg3::before{
+        display: none;
+    }
+    .formbtn{
+        width: 50%;
+    }
+    .formR{
+        width: 75% !important;
+    }
+}
