@@ -103,23 +103,8 @@ z-index: -1;
     color: white;
     
 }
-@media only screen and (max-width: 592px){
-     .formR{
-        flex-direction: column;
-     }
-    
-}
-@media only screen and (max-width: 768px){
-    .ref{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content:center;
-    }
-    .mE{
-        margin-right: 0px !important;
-    }
-}
+
+
 
 @media only screen and (max-width: 992px){
     h1{
@@ -140,4 +125,28 @@ z-index: -1;
     .formR{
         width: 75% !important;
     }
+    .navbar-nav li{
+        text-align: center;
+    }
+    .navbar-nav button{
+        margin-top: 10px;
+        text-align: center;
+    }
+}
+@media only screen and (max-width: 768px){
+    .ref{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content:center;
+    }
+    .mE{
+        margin-right: 0px !important;
+    }
+}
+@media only screen and (max-width: 592px){
+     .formR{
+        flex-direction: column;
+     }
+    
 }
